@@ -20,11 +20,11 @@
     .audio-wave{display:flex;gap:4px;justify-content:center;margin-top:2rem;height:42px;align-items:center}.wave-bar{width:4px;height:18px;background:linear-gradient(to top,var(--cyan),var(--pink));border-radius:3px;animation:wave 1.5s ease-in-out infinite}.wave-bar:nth-child(2){animation-delay:.1s}.wave-bar:nth-child(3){animation-delay:.2s}.wave-bar:nth-child(4){animation-delay:.3s}.wave-bar:nth-child(5){animation-delay:.4s}@keyframes wave{0%,100%{transform:scaleY(1)}50%{transform:scaleY(2.15)}}
     section{padding:92px 5%;max-width:1400px;margin:auto}.section-intro{text-align:center;max-width:760px;margin:-2.5rem auto 3.2rem;color:var(--muted)}h2{font-family:'Orbitron',monospace;font-size:clamp(2rem,4vw,3rem);text-align:center;margin-bottom:4rem;background:linear-gradient(45deg,var(--cyan),var(--pink));-webkit-background-clip:text;-webkit-text-fill-color:transparent}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.6rem}.card{background:rgba(255,255,255,.05);backdrop-filter:blur(10px);padding:1.9rem;border-radius:20px;border:1px solid var(--line);transition:.25s}.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.25)}.card h3{font-family:'Orbitron',monospace;font-size:1.12rem;margin-bottom:.7rem}.card p{color:var(--muted)}
     .testimonial-wrap{max-width:860px;margin:auto;display:grid;gap:1.2rem}.testimonial{background:rgba(255,255,255,.045);padding:1.7rem 1.9rem;border-radius:18px;border-left:3px solid rgba(0,212,255,.65);font-style:italic;color:rgba(255,255,255,.88)}
-    .team-grid{grid-template-columns:repeat(3,minmax(220px,1fr));max-width:1000px;margin:auto}.team-card{text-align:center}.team-avatar{width:104px;height:104px;border-radius:50%;margin:0 auto 1.2rem;border:3px solid rgba(0,212,255,.30);display:flex;align-items:center;justify-content:center;font-family:'Orbitron',monospace;font-weight:800;background:rgba(255,255,255,.06);object-fit:cover;object-position:center 28%}.team-name{font-family:'Orbitron',monospace;font-size:1.08rem;font-weight:700;margin-bottom:.35rem}.team-role{color:var(--cyan);font-weight:500;font-size:.95rem;margin-bottom:.7rem}.mini-link{display:inline-block;color:rgba(255,255,255,.82);text-decoration:none;font-size:.86rem;margin-top:.9rem}.mini-link+.mini-link{margin-left:.75rem}.mini-link:hover{color:var(--cyan)}
+    .team-grid{display:flex;flex-wrap:wrap;justify-content:center;max-width:1000px;margin:auto}.team-card{flex:0 0 calc((100% - 3.2rem) / 3);text-align:center}.team-avatar{width:104px;height:104px;border-radius:50%;margin:0 auto 1.2rem;border:3px solid rgba(0,212,255,.30);display:flex;align-items:center;justify-content:center;font-family:'Orbitron',monospace;font-weight:800;background:rgba(255,255,255,.06);object-fit:cover;object-position:center 28%}.team-name{font-family:'Orbitron',monospace;font-size:1.08rem;font-weight:700;margin-bottom:.35rem}.team-role{color:var(--cyan);font-weight:500;font-size:.95rem;margin-bottom:.7rem}.mini-link{display:inline-block;color:rgba(255,255,255,.82);text-decoration:none;font-size:.86rem;margin-top:.9rem}.mini-link+.mini-link{margin-left:.75rem}.mini-link:hover{color:var(--cyan)}
     .project-title{font-family:'Orbitron',monospace;font-size:1.25rem;font-weight:700;margin-bottom:.45rem}.project-creators{color:var(--cyan);font-weight:500;margin-bottom:1.1rem}.project-links{display:flex;gap:.7rem}.project-link{flex:1;padding:.65rem;background:rgba(255,255,255,.085);color:#fff;text-decoration:none;border-radius:999px;text-align:center;font-size:.83rem}.project-link:hover{background:linear-gradient(45deg,var(--cyan),var(--pink))}.class-card{grid-column:1/-1;text-align:center;padding:2.4rem}.class-btn{display:inline-block;margin-top:1rem;padding:.95rem 2rem;background:linear-gradient(135deg,var(--yellow),var(--pink));color:#fff;text-decoration:none;border-radius:999px;font-weight:700;font-family:'Orbitron',monospace}.class-btn:hover{transform:translateY(-2px)}
     .contact-shell{max-width:850px;margin:auto;background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:24px;padding:2.2rem}.contact-copy{text-align:center;color:var(--muted);max-width:650px;margin:0 auto 1.8rem}.contact-toggle{display:block;margin:auto;border:0;cursor:pointer}.contact-form{display:none;margin-top:1.8rem}.contact-form.open{display:block}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.field{display:flex;flex-direction:column;gap:.42rem}.field.full{grid-column:1/-1}.field label{font-size:.82rem;color:rgba(255,255,255,.75)}input,select,textarea{width:100%;background:rgba(0,0,0,.27);border:1px solid rgba(255,255,255,.14);border-radius:12px;color:#fff;padding:.85rem .95rem;font:inherit}select option{color:#111}textarea{min-height:140px;resize:vertical}input:focus,select:focus,textarea:focus{outline:none;border-color:rgba(0,212,255,.65);box-shadow:0 0 0 3px rgba(0,212,255,.08)}.form-actions{display:flex;justify-content:flex-end;align-items:center;gap:1rem;margin-top:1rem}.status{font-size:.86rem;color:var(--muted)}.honeypot{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}.note{text-align:center;font-size:.78rem;color:rgba(255,255,255,.48);margin-top:1rem}
     footer{margin-top:5rem;background:rgba(0,0,0,.76);border-top:1px solid rgba(255,255,255,.08);padding:2rem 5%;text-align:center;color:rgba(255,255,255,.62)}.footer-inner{max-width:1100px;margin:auto;display:flex;flex-direction:column;align-items:center;gap:.7rem}.gaps-mark{height:34px;width:auto;max-width:160px;object-fit:contain;opacity:.64;transition:.25s}.gaps-mark:hover{opacity:.95}.footer-links{display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap}.footer-links a{color:rgba(255,255,255,.62);text-decoration:none;font-size:.82rem}.footer-links a:hover{color:var(--cyan)}
-    @media(max-width:800px){.nav-links{display:none}.athens-text span{display:none}.athens-mini{padding-left:.6rem}.athens-text strong{font-size:.52rem}.team-grid{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}section{padding:76px 6%}.hero{padding-left:6%;padding-right:6%}.project-links{flex-direction:column}.footer-inner{gap:1rem}}
+    @media(max-width:800px){.nav-links{display:none}.athens-text span{display:none}.athens-mini{padding-left:.6rem}.athens-text strong{font-size:.52rem}.team-card{flex-basis:100%}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}section{padding:76px 6%}.hero{padding-left:6%;padding-right:6%}.project-links{flex-direction:column}.footer-inner{gap:1rem}}
   
 .gaps-mini span{font-family:Inter,sans-serif;font-size:.72rem;font-weight:600;letter-spacing:.04em;white-space:nowrap;color:rgba(255,255,255,.72)}
 .gaps-mini:hover span{color:rgba(255,255,255,.95)}
@@ -41,14 +41,58 @@
 @media(max-width:1050px){.athens-text span{display:none}.nav-links,.nav{gap:.8rem}.gaps-mini img{height:24px;max-width:68px}}
 @media(max-width:720px){header nav{align-items:flex-start}.brand-wrap{flex-wrap:wrap;row-gap:.35rem}.athens-mini,.gaps-mini{padding-left:.55rem}.gaps-mini img{height:22px}.gaps-mini span{font-size:.68rem}}
 
+
+    #content .section-intro{max-width:none}
+    #projects .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    @media(max-width:850px){#projects .grid{grid-template-columns:1fr}}
+    .hero-title{position:relative;margin-top:1.75rem}
+    .edition-sticker{cursor:pointer;position:absolute;z-index:1;top:clamp(.36rem,.9vw,.67rem);left:0;transform-origin:32% bottom;white-space:nowrap;padding:.35rem .85rem;border:2px solid #fff4bf;border-radius:.55rem;background:var(--yellow);color:#21162a;box-shadow:2px 3px 0 var(--pink);font:700 .8rem/1.2 Orbitron,monospace;transform:translate(-5%,-100%) rotate(0deg)}
+
+    .edition-sticker:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+    .hero-title.is-resetting .edition-sticker,.hero-title.is-resetting .title-letter{animation:none}
+    .hero-title h1{background:none;-webkit-text-fill-color:currentColor}
+    .title-word,.title-letter{display:inline-block}
+    .title-letter{
+      color:color-mix(in srgb,var(--letter-start),var(--letter-end) var(--letter-mix));
+      transform-origin:50% 70%;
+    }
+    .title-word:first-child{--letter-start:var(--cyan);--letter-end:var(--pink)}
+    .title-word:last-child{--letter-start:var(--pink);--letter-end:var(--yellow)}
+    @media(prefers-reduced-motion:no-preference){
+      .edition-sticker{animation:edition-drop 2.55s .12s both linear,edition-tilt .3s 3.42s ease-in-out forwards}
+      .title-word:first-child .title-letter:first-child{--ripple-scale:1.28}
+      .title-letter{animation:letter-ripple .56s calc(1.66s + var(--letter-index) * 66ms) both}
+    }
+    @keyframes edition-drop{
+      0%{opacity:0;transform:translate(-5%,calc(-100% - 13rem)) rotate(-27deg)}
+      12%{opacity:1}
+      60.47%{transform:translate(-5%,-100%) rotate(-8deg);animation-timing-function:ease-out}
+      70.35%{transform:translate(-5%,calc(-100% - 1.35rem)) rotate(5deg);animation-timing-function:ease-in}
+      79.14%{transform:translate(-5%,-100%) rotate(-3deg);animation-timing-function:ease-out}
+      84.63%{transform:translate(-5%,calc(-100% - .62rem)) rotate(3deg);animation-timing-function:ease-in}
+      90.12%{transform:translate(-5%,-100%) rotate(-2deg);animation-timing-function:ease-out}
+      94.51%{transform:translate(-5%,calc(-100% - .28rem)) rotate(1deg);animation-timing-function:ease-in}
+      100%{transform:translate(-5%,-100%) rotate(0deg)}
+    }
+    @keyframes edition-tilt{
+      from{transform:translate(-5%,-100%) rotate(0deg)}
+      to{transform:translate(-5%,calc(-100% - 1.65rem)) rotate(-13deg)}
+    }
+    @keyframes letter-ripple{
+      0%,100%{transform:scale(1)}
+      39%{transform:translateY(-.07em) scale(var(--ripple-scale,1.21))}
+    }
     </style>
 </head>
 <body>
-<header><nav><div class="brand-wrap"><a class="logo" href="#top">Creative Signals</a><a class="athens-mini" href="https://athensnetwork.eu/" target="_blank" rel="noopener" aria-label="ATHENS Network"><span class="athens-a">A</span><span class="athens-text"><strong>ATHENS</strong><span>ATHENS Network</span></span></a><a class="gaps-mini" href="https://www.gaps.ssr.upm.es" target="_blank" rel="noopener" aria-label="GAPS · UPM"><img src="assets/gaps-mark-v4122.png" alt="GAPS"><span>GAPS · UPM</span></a></div><ul class="nav-links"><li><a href="#content">Content</a></li><li><a href="#team">Team</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
+<header><nav><div class="brand-wrap"><a class="logo" href="#top">Creative Signals</a><a class="athens-mini" href="https://athensnetwork.eu/" target="_blank" rel="noopener" aria-label="ATHENS Network"><span class="athens-a">A</span><span class="athens-text"><strong>ATHENS</strong><span>ATHENS Network</span></span></a><a class="gaps-mini" href="https://www.gaps.ssr.upm.es" target="_blank" rel="noopener" aria-label="GAPS · UPM"><img src="assets/gaps-mark-v4122.png" alt="GAPS"><span>GAPS · UPM</span></a></div><ul class="nav-links"><li><a href="#content">Content</a></li><li><a href="#team">Team</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul></nav></header>
 <main id="top">
   <section class="hero">
     <div class="eyebrow">ATHENS Programme · Universidad Politécnica de Madrid</div>
-    <h1>Creative Signals</h1>
+    <div class="hero-title">
+      <button class="edition-sticker" type="button" aria-label="2nd Edition — replay animation">2nd Edition</button>
+      <h1 aria-label="Creative Signals"><span class="title-word"><span class="title-letter" style="--letter-index:0;--letter-mix:0%">C</span><span class="title-letter" style="--letter-index:1;--letter-mix:14%">r</span><span class="title-letter" style="--letter-index:2;--letter-mix:29%">e</span><span class="title-letter" style="--letter-index:3;--letter-mix:43%">a</span><span class="title-letter" style="--letter-index:4;--letter-mix:57%">t</span><span class="title-letter" style="--letter-index:5;--letter-mix:71%">i</span><span class="title-letter" style="--letter-index:6;--letter-mix:86%">v</span><span class="title-letter" style="--letter-index:7;--letter-mix:100%">e</span></span> <span class="title-word"><span class="title-letter" style="--letter-index:8;--letter-mix:0%">S</span><span class="title-letter" style="--letter-index:9;--letter-mix:17%">i</span><span class="title-letter" style="--letter-index:10;--letter-mix:33%">g</span><span class="title-letter" style="--letter-index:11;--letter-mix:50%">n</span><span class="title-letter" style="--letter-index:12;--letter-mix:67%">a</span><span class="title-letter" style="--letter-index:13;--letter-mix:83%">l</span><span class="title-letter" style="--letter-index:14;--letter-mix:100%">s</span></span></h1>
+    </div>
     <p>Generative Sound Engineering with AI<br>Learn, experiment and build creative audio systems in an intensive hands-on course.</p>
     <a href="#content" class="cta"><i class="fa-solid fa-wave-square"></i> Explore course</a>
     <div class="audio-wave" aria-hidden="true"><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div><div class="wave-bar"></div></div>
@@ -56,11 +100,24 @@
 
   <section id="content">
     <h2>Course Content</h2>
+    <p class="section-intro">In this hands-on ATHENS course, you’ll learn how to <strong>capture and process sound</strong>, use <strong>generative AI</strong> to reshape recordings, and produce a mix in a <strong>digital audio workstation</strong>. You’ll put those skills to work in a <strong>team project</strong> and learn how to adapt your mix for a <strong>live audience</strong>.</p>
     <div class="grid">
-      <article class="card"><h3><i class="fas fa-brain" style="color:var(--cyan)"></i> AI Foundations</h3><p>Core audio representations and modern generative models for sound design.</p></article>
-      <article class="card"><h3><i class="fas fa-code" style="color:var(--pink)"></i> Hands-on Labs</h3><p>Python-based workflows for text-to-audio and real-time sound transformation.</p></article>
-      <article class="card"><h3><i class="fas fa-music" style="color:var(--yellow)"></i> Creative Prototypes</h3><p>Build AI-driven instruments and interactive audio workstations.</p></article>
-      <article class="card"><h3><i class="fas fa-play-circle" style="color:var(--green)"></i> Go live!</h3><p>Live production, control and monitoring. Adapt the final result to room conditions.</p></article>
+      <article class="card">
+        <h3><i class="fas fa-wave-square" style="color:var(--cyan)" aria-hidden="true"></i> Digital Audio Foundations</h3>
+        <p>Learn how sound becomes a digital signal through sampling and quantization. Read spectra and spectrograms, measure levels and loudness, and use filters and EQ to shape sound.</p>
+      </article>
+      <article class="card">
+        <h3><i class="fas fa-brain" style="color:var(--pink)" aria-hidden="true"></i> Deep Learning &amp; Generative Audio</h3>
+        <p>Explore how AI can separate a recording into editable stems or generate new sounds. Use those tools with field recordings and music to build a creative audio project.</p>
+      </article>
+      <article class="card">
+        <h3><i class="fas fa-sliders" style="color:var(--yellow)" aria-hidden="true"></i> The DAW &amp; Mixing Workflow</h3>
+        <p>Record and edit audio and MIDI, route tracks through buses and plug-ins, and automate changes over time. Shape the mix with EQ, compression and gates, then export it.</p>
+      </article>
+      <article class="card">
+        <h3><i class="fas fa-microphone" style="color:var(--green)" aria-hidden="true"></i> Live Sound Engineering</h3>
+        <p>Follow the signal from microphones to the digital mixing console and PA. Set up front-of-house and monitor mixes, manage feedback, and adapt sound reinforcement to the venue.</p>
+      </article>
     </div>
   </section>
 
@@ -70,21 +127,30 @@
       <article class="card team-card"><img class="team-avatar" src="/images/people/jl.jpg" alt="José Luis Blanco Murillo" width="104" height="104" loading="lazy" decoding="async"><div class="team-name">Dr. J.L. Blanco</div><div class="team-role">Signal processing & audio technologies</div><p>Course coordination and signal-processing foundations.</p><a class="mini-link" href="/people/jose-luis-blanco-murillo/">GAPS profile ↗</a></article>
       <article class="card team-card"><img class="team-avatar" src="/images/people/mateo.jpeg" alt="Mateo José Cámara Largo" width="104" height="104" loading="lazy" decoding="async"><div class="team-name">Dr. M. Cámara</div><div class="team-role">AI Audio Expert</div><p>Deep and generative audio models.</p><a class="mini-link" href="/people/mateo-jose-camara-largo/">GAPS profile ↗</a></article>
       <article class="card team-card"><img class="team-avatar" src="/images/people/fer.jpeg" alt="Fernando Marcos Macías" width="104" height="104" loading="lazy" decoding="async"><div class="team-name">Fernando Marcos</div><div class="team-role">Sound & AI Engineer</div><p>Interactive sound systems and practical sessions.</p><a class="mini-link" href="/people/fernando-marcos-macias/">GAPS profile ↗</a></article>
+      <article class="card team-card"><img class="team-avatar" src="/images/people/mpilar.jpeg" alt="María Pilar Daza Llin" width="104" height="104" loading="lazy" decoding="async"><div class="team-name">María Pilar Daza Llin</div><div class="team-role">PhD students</div><a class="mini-link" href="/people/maria-pilar-daza-llin/">GAPS profile ↗</a></article>
+      <article class="card team-card"><img class="team-avatar" src="/images/people/victor.jpeg" alt="Víctor Gutiérrez García" width="104" height="104" loading="lazy" decoding="async"><div class="team-name">Víctor Gutiérrez García</div><div class="team-role">PhD students</div><p>Digital audio workstations</p><a class="mini-link" href="/people/victor-gutierrez-garcia/">GAPS profile ↗</a></article>
     </div>
   </section>
 
-  <!-- Projects & Editions temporarily hidden; remove these markers to restore the section.
   <section id="projects">
     <h2>Projects & Editions</h2>
-    <p class="section-intro">Selected outcomes from previous editions and a place for each class to keep its work together.</p>
+    <p class="section-intro">Selected projects from the 2026 edition. Explore Class 2026 to listen to the tracks and meet the teams.</p>
     <div class="grid">
-      <article class="card"><div class="project-title">AI Wind Chimes</div><div class="project-creators">Student project</div><p>Creative audio prototype developed during the course.</p></article>
-      <article class="card"><div class="project-title">Neural Athens</div><div class="project-creators">Student project</div><p>Generative sound experimentation from a previous edition.</p></article>
-      <article class="card"><div class="project-title">Voice Sculptor</div><div class="project-creators">Student project</div><p>Interactive voice and audio transformation prototype.</p></article>
-      <article class="card class-card"><div class="project-title" style="font-size:1.7rem">Class 2025</div><p>Students, projects and moments from the 2025 edition.</p><a href="class2025.html" class="class-btn">View Class 2025</a></article>
+      <article class="card">
+        <h3 class="project-title">Sound of Madrid</h3>
+        <p>Field recordings from Madrid become a 116 BPM composition that blends street ambience with house and dembow rhythms.</p>
+      </article>
+      <article class="card">
+        <h3 class="project-title">Boyonderline</h3>
+        <p>A mashup of Tame Impala’s <em>Borderline</em> with Caribbean rhythms, built from AI-separated stems and newly recorded guitar parts.</p>
+      </article>
+      <article class="card">
+        <h3 class="project-title">Italian–Turkish Percussion Fusion</h3>
+        <p>Sezen Aksu and Franco Battiato trade vocals in a mashup with a darbuka break shaped from the team’s own recordings.</p>
+      </article>
+      <article class="card class-card"><div class="project-title" style="font-size:1.7rem">Class 2026</div><p>Students, projects and moments from the 2026 edition.</p><a href="class2026.html" class="class-btn">View Class 2026</a></article>
     </div>
   </section>
-  -->
 
   <section id="contact">
     <h2>Questions about the course?</h2>
@@ -113,6 +179,38 @@
   </div>
 </footer>
 <script>
+const heroTitle = document.querySelector('.hero-title');
+const editionSticker = heroTitle.querySelector('.edition-sticker');
+const titleLetters = [...heroTitle.querySelectorAll('.title-letter')];
+const motionPreference = matchMedia('(prefers-reduced-motion: no-preference)');
+let colorAnimations = [];
+
+function playTitleColors() {
+  const firstPulse = titleLetters[0].getAnimations()[0];
+  const lastPulse = titleLetters.at(-1).getAnimations()[0];
+  const colors = titleLetters.map(letter => getComputedStyle(letter).color);
+  const { delay } = firstPulse.effect.getTiming();
+  const duration = lastPulse.effect.getComputedTiming().endTime - delay;
+
+  colorAnimations = titleLetters.map((letter, index) => {
+    const frames = Array.from({ length: colors.length + 1 }, (_, step) => ({
+      color: colors[(index - step + colors.length) % colors.length],
+    }));
+    return letter.animate(frames, { delay, duration });
+  });
+}
+
+if (motionPreference.matches) playTitleColors();
+
+editionSticker.addEventListener('click', () => {
+  if (!motionPreference.matches) return;
+  for (const animation of colorAnimations) animation.cancel();
+  heroTitle.classList.add('is-resetting');
+  // Apply the reset before restoring the CSS animations.
+  void heroTitle.offsetWidth;
+  heroTitle.classList.remove('is-resetting');
+  playTitleColors();
+});
   const form = document.getElementById('contactForm');
   const statusEl = document.getElementById('formStatus');
   const submitButton = form.querySelector('button[type="submit"]');
