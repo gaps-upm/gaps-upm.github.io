@@ -1,9 +1,46 @@
-# Manual news feed for the About page.
+# Manual news feed for the home page.
 # Add newest items first. The content field supports Markdown links.
+# For LinkedIn posts, set linkedin.url to the original post URL.
 #
 # Example:
 # - date: "2026-06-08"
 #   content: "Our paper was accepted at [Conference Name](https://example.com)."
+
+- date: "2026-12-03"
+  label: "Creative Signals ATHENS 2026"
+  content: "The second Creative Signals ATHENS course brought 20 students to UPM from 16 to 20 November. Through lectures, tutorials and hands-on sessions, they used signal processing and AI to turn their ideas into sound."
+  linkedin:
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7534269390553264128"
+
+- date: "2026-11-30"
+  label: "ETSIT-UPM awards for GAPS researchers"
+  content: "Bárbara Rodríguez Martín won the award for the best master’s thesis in Telecommunications Engineering and the Isdefe award for the best thesis in Defence and Security. Patricia A. Apellániz received doctoral recognition through the Francisco Ros Training Programme."
+  linkedin:
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7533147560715300866"
+
+- date: "2026-11-23"
+  label: "Creative Signals at UPM Conecta"
+  content: "GAPS hosted a Creative Signals session at UPM Conecta, where students from several European universities explored how digital signal processing and generative AI can be used to create sound."
+  linkedin:
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7530630035175772160"
+
+- date: "2026-11-17"
+  label: "GAPS at the ETSIT Science Fair"
+  content: "At the ETSIT Science Fair, GAPS presented research on speech synthesis with limited training data, automatic equalisation of audio playback systems and interpretable diabetes risk estimation."
+  linkedin:
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7528513629261000704"
+
+- date: "2026-11-10"
+  label: "AI for health and sound at UPM Conecta"
+  content: "GAPS announced two public activities for UPM Conecta: an interactive workshop on how AI can help estimate health risks and live demonstrations of AI-assisted sound creation by ATHENS students."
+  linkedin:
+    url: "https://www.linkedin.com/feed/update/urn:li:activity:7525864857410191360"
+
+- date: "2026-10-27"
+  label: "Tecniacústica 2026"
+  content: "The GAPS speech, audio and acoustics team presented four studies at Tecniacústica 2026 in Granada, covering acoustic inverse problems, physical sound synthesis, speech synthesis and room impulse response processing."
+  linkedin:
+    url: "https://es.linkedin.com/posts/grupo-de-procesado-de-aplicaciones-de-se%C3%B1al-gaps_la-semana-pasada-el-equipo-de-voz-audio-activity-7520870813332303872-ALz7"
 
 - date: "2026-06-08"
   label: "Open positions"

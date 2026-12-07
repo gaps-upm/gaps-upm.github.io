@@ -3,7 +3,14 @@ import Base from '../layouts/Base.astro';
 import { readYaml } from '../lib/content';
 import { marked } from 'marked';
 
-const news = (await readYaml<any[]>('news.yml'))
+interface NewsItem {
+  date: string;
+  label?: string;
+  content: string;
+  linkedin?: { url: string };
+}
+
+const news = (await readYaml<NewsItem[]>('news.yml'))
   .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
   .slice(0, 5);
 const featured = await readYaml<any[]>('home_publications.yml');
@@ -38,7 +45,12 @@ const prettyDate = (value: string) => {
         return <article class="news-feed__item">
           <time class="news-feed__date" datetime={item.date}><span>{date.monthDay},</span><span>{date.year}</span></time>
           <div class="news-feed__content">
-            {item.label && <p class="news-feed__label">{item.label}</p>}
+            {(item.label || item.linkedin) && (
+              <div class="news-feed__item-heading">
+                {item.label && <h3 class="news-feed__label">{item.label}</h3>}
+                {item.linkedin && <a class="news-feed__linkedin-link" href={item.linkedin.url}>View on LinkedIn</a>}
+              </div>
+            )}
             <p set:html={marked.parseInline(item.content)} />
           </div>
         </article>;
@@ -57,8 +69,8 @@ const prettyDate = (value: string) => {
   <section class="home-publications" aria-labelledby="publications-slider-heading">
     <div class="home-publications__header"><h2 id="publications-slider-heading">Recent Publications</h2></div>
     <div class="publications-slider">
-      <button class="slider-nav prev" type="button" onclick="moveSlide(-1)" aria-label="Previous publications"><span aria-hidden="true">&lsaquo;</span></button>
-      <button class="slider-nav next" type="button" onclick="moveSlide(1)" aria-label="Next publications"><span aria-hidden="true">&rsaquo;</span></button>
+      <button class="slider-nav prev" type="button" onclick="moveSlide(-1)" aria-label="Previous publications">←</button>
+      <button class="slider-nav next" type="button" onclick="moveSlide(1)" aria-label="Next publications">→</button>
       <div class="slider-container" id="sliderContainer">
         {featured.map((publication) => <article class="slide publication-card">
           <button class="publication-card__image-button" type="button" onclick={`event.stopPropagation(); openZoom('${publication.image}')`} aria-label={`Zoom poster for ${publication.title}`}>
