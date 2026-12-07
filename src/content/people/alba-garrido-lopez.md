@@ -4,6 +4,9 @@ person_slug: alba-garrido-lopez
 group: phd_students
 email: alba.garrido.lopez@upm.es
 photo: "/src/assets/people/new_images/AGL.png"
+links:
+- label: Scholar
+  url: https://scholar.google.com/citations?user=yMo2cLIAAAAJ&hl=en
 ---
 Alba Garrido López is a teaching assistant and Ph.D. candidate in the Communications Technologies and Systems program at Universidad Politécnica de Madrid (UPM), supervised by Dr. Juan Parras Moral within the Signal Processing Applications Group (GAPS). She holds a B.Sc. in Biomedical Engineering and an M.Sc. in Signal Theory and Communications, with a specialization in Machine Learning for Big Data, both from UPM.
 
