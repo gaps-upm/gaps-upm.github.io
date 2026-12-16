@@ -67,6 +67,8 @@ The optional maintenance tools live in the local root `scripts/` folder, which i
 python3 scripts/update_publications_from_scholar.py --year 2026
 ```
 
+When running the importer from a separate tools checkout, pass `--site-root /path/to/gaps-upm.github.io` to each command. Install the site's Node dependencies with `npm ci` in the website checkout. Use `--review-file` if you keep the review JSON in a different location.
+
 Review `reviews/scholar-2026.md`, organised by researcher, and update the matching records in `reviews/scholar-2026.json`:
 
 - Keep `status: "pending"` if uncertain.
@@ -85,19 +87,19 @@ Collection does not edit `src/data/publications.yml`. Import adds approved entri
 
 Use `--author "Mateo"` to collect only one researcher; decisions for other researchers remain saved. Collection failures are listed separately from results, and similar titles are flagged for review rather than discarded automatically. The importer does not yet resolve DOI identifiers or verify authorship automatically.
 
-## Publication research map
+## Publication topics
 
-`src/data/research_topics.yml` defines topic labels, colours, and title-matching patterns. These are initial suggestions, not a reviewed classification or citation network. Papers connect to topic nodes; dot size does not represent citations or impact.
+`src/data/research_topics.yml` defines topic labels, colours, and title-matching patterns. The publications page uses these topics for search and filtering. The optional research map files and restoration instructions live in the local `scripts/publication-map/` folder.
 
-To override suggestions for a paper in `src/data/publications.yml`, add an explicit topic list. The first topic determines its map cluster; other topics add connections and search filters:
+To override suggestions for a paper in `src/data/publications.yml`, add an explicit topic list. The first topic determines the paper's main cluster when using the optional map. All listed topics are available to the publication list filters.
 
 ```yaml
 topics: [vision, ml]
 ```
 
-Use only topic IDs defined in `research_topics.yml`. Unknown or empty explicit lists fail the build. Topic and year filters and text search are shared by the map and the publication list; existing publication links open the list and expand the relevant year.
+Use only topic IDs defined in `research_topics.yml`. Unknown or empty explicit lists fail the build. Existing publication links open the list and expand the relevant year.
 
-The 2026 papers have individually assigned `topics` and `research` metadata. See `reviews/publication-topics-2026.md` for classification criteria, sources, and open questions. `research.area` is a broad topic ID; `tasks` and `methods` are readable English labels (reuse existing spellings). `basis` records whether the classification used an abstract, only a title, or needs a source. `source` and `note` preserve editorial reasoning. Unverified methods stay empty. Area, tasks, and methods appear in the selected-paper panel and are searchable; older papers still use the initial title rules.
+The 2026 papers have individually assigned `topics` and `research` metadata. See `reviews/publication-topics-2026.md` for classification criteria, sources, and open questions. `research.area` is a broad topic ID. `tasks` and `methods` are readable English labels that can be searched in the publication list. Reuse existing spellings. `basis` records whether the classification used an abstract, only a title, or needs a source. `source` and `note` preserve editorial reasoning. Unverified methods stay empty. Older papers use the initial title rules.
 
 ## Contributions
 
