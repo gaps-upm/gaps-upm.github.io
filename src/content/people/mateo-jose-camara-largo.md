@@ -11,5 +11,8 @@ links:
   url: https://www.mateocamara.com
 - label: Scholar
   url: https://scholar.google.es/citations?hl=en&user=muINbiEAAAAJ&view_op=list_works&sortby=pubdate
+- label: ORCID
+  url: https://orcid.org/0000-0002-1055-6315
 author_key: camara
+author_label: "Cámara Largo, M."
 ---

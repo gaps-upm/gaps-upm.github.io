@@ -14,15 +14,12 @@ for (const group of groups) for (const publication of group.items) {
   publication.research = publicationResearch(publication, topics);
 }
 const currentYear = Number(new Intl.DateTimeFormat('en', { year: 'numeric', timeZone: 'Europe/Madrid' }).format(new Date()));
-const authors = readYaml<any[]>('publication_authors.yml');
-const authorLabels = Object.fromEntries(authors.map((author) => [author.key, author.label]));
-const people = await getCollection('people');
-const authorSlugByKey = Object.fromEntries(authors.filter(author => author.profile_slug).map(author => [author.key, author.profile_slug]));
-const peopleNamesBySlug = Object.fromEntries(people.map(({id: slug, data}) => [slug, data.title]));
-const authorSearchNames = Object.fromEntries(authors.map((author) => [
-  author.key,
-  [author.label, peopleNamesBySlug[authorSlugByKey[author.key]]].filter(Boolean).join(' '),
-]));
+const authorSearchNames = new Map<string, string>();
+for (const { id, data } of await getCollection('people')) {
+  const key = data.author_key ?? id;
+  if (authorSearchNames.has(key)) throw new Error(`Duplicate publication author key: ${key}`);
+  authorSearchNames.set(key, [data.author_label, data.title].filter(Boolean).join(' '));
+}
 
 function iconForLink(label: string) {
   const normalized = label.toLowerCase();
@@ -54,7 +51,7 @@ function iconForLink(label: string) {
   </section>
   <div id="publication-list-view">
   {groups.map((group) => <details class="publication-year-group" open={Number(group.year) === currentYear}><summary class="publication-year-summary"><h2 class="publication-year">{group.year}</h2><span class="publication-year-count">{group.items.length} publications</span></summary><ul class="publication-list">{group.items.map((publication: any) => {
-    const publicationAuthors = (publication.authors_tags || []).map((key: string) => authorSearchNames[key] || authorLabels[key] || key).join(' ');
+    const publicationAuthors = (publication.authors_tags || []).map((key: string) => authorSearchNames.get(key) ?? key).join(' ');
     const linkLabels = (publication.links || []).map((link: any) => link.label).join(' ');
     return <li class="publication-item" id={publication.id} data-topics={publication.topics.join(',')} data-year={group.year} data-authors={publication.authors_tags?.join(',')} data-search={`${publication.citation} ${publicationAuthors} ${group.year} ${linkLabels} ${publication.topics.map((id: string) => topics.find(topic => topic.id === id)?.label).join(' ')} ${publication.research ? [...publication.research.tasks, ...publication.research.methods].join(' ') : ''}`}><div class="publication-citation" set:html={marked.parseInline(publication.citation)} />{publication.links && <div class="publication-links">{publication.links.map((link: any) => <a href={link.url} target="_blank" rel="noreferrer noopener"><i class={iconForLink(link.label)} aria-hidden="true"></i>{link.label}</a>)}</div>}</li>;
   })}</ul></details>)}

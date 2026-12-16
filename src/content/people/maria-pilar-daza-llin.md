@@ -7,7 +7,12 @@ photo: "/src/assets/people/new_images/MPDL.png"
 links:
 - label: Scholar
   url: https://scholar.google.com/citations?user=0dOlZ3EAAAAJ&hl=es
+- label: ORCID
+  url: https://orcid.org/0009-0006-3957-7511
+- label: UPM 
+  url: https://portalcientifico.upm.es/es/ipublic/researcher/338512
 author_key: daza
+author_label: "Daza Llín, M. P."
 ---
 Mi nombre es María Pilar Daza LLin y mi actividad académica e investigadora se desarrolla en el ámbito del procesado de señal, inteligencia artificial aplicada al habla y las comunicaciones, con especial interés en los sistemas de síntesis, traducción y análisis multimodal. Tras completar el Grado en Ingeniería y Sistemas de Datos y el Máster en Teoría de la Señal y Comunicaciones en la Universidad Politécnica de Madrid, inicié el Programa de Doctorado en Tecnologías y Sistemas de Comunicaciones, en el que continúo actualmente.
 

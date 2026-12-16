@@ -22,6 +22,20 @@ const directory = peopleGroups.flatMap(group => people
   .filter(({ data }) => data.group === group.id)
   .map(person => ({ ...person, group })));
 
+function isIdentifierLink(link: { label: string; url: string }) {
+  const label = link.label.trim().toLowerCase();
+  if (label === 'orcid' || label === 'openalex') return true;
+  try {
+    const hostname = new URL(link.url).hostname.toLowerCase().replace(/^www\./, '');
+    return hostname === 'orcid.org'
+      || hostname.endsWith('.orcid.org')
+      || hostname === 'openalex.org'
+      || hostname.endsWith('.openalex.org');
+  } catch {
+    return false;
+  }
+}
+
 const profiles = await Promise.all(directory.map(async ({ id: slug, data, group }) => {
   const source = data.photo ? await portraitSource(data.photo) : null;
   const thumbnails = source ? await Promise.all([80, 160].map((width) =>
@@ -39,7 +53,7 @@ const profiles = await Promise.all(directory.map(async ({ id: slug, data, group 
     photoWidth: thumbnails[0]?.attributes.width,
     photoHeight: thumbnails[0]?.attributes.height,
     affiliation: data.affiliation || '',
-    links: data.links,
+    links: data.links.filter(link => !isIdentifierLink(link)),
   };
 }));
 ---

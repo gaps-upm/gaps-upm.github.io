@@ -3,7 +3,13 @@ title: Santiago Loza Morcillo
 person_slug: santiago-loza-morcillo
 group: phd_students
 email: santiago.loza.morcillo@alumnos.upm.es
+links: 
+- label: UPM
+  url: https://portalcientifico.upm.es/cat/ipublic/researcher/337840
+- label: ORCID
+  url: https://orcid.org/0009-0006-5945-0868
 author_key: loza-morcillo
+author_label: "Loza Morcillo, S."
 research_keywords:
   - Antenna Arrays, Radar, Artificial Intelligence, Wireless Communications,
     5G/6G, Electromagnetic Systems, Defense Technologies, Beam Steering,

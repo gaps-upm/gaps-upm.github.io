@@ -8,6 +8,7 @@ links:
 - label: Scholar
   url: https://scholar.google.com/citations?user=EJKrLsIAAAAJ
 author_key: elizo
+author_label: "Elizo, M."
 research_keywords:
   - Deep Generative Models, Causal Machine Learning, Synthetic Data Generation
 ---

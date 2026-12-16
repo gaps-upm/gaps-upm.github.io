@@ -29,7 +29,7 @@ Create the production site with `npm run build` (output: `dist/`) and preview it
 | News archive and latest five homepage items | `src/data/news.yml` |
 | People and directory settings | One Markdown file per person in `src/content/people/` |
 | Research-line pages | `src/content/research/<slug>.md` |
-| Publications, author identities, and topics | `src/data/publications.yml`, `src/data/publication_authors.yml`, and `src/data/research_topics.yml` |
+| Publications, authors without profiles, and topics | `src/data/publications.yml`, `src/data/publication_authors.yml`, and `src/data/research_topics.yml` |
 | Featured papers and poster gallery | `src/data/home_publications.yml` and `src/data/posters.yml` |
 | Projects, teaching, and open positions | `src/data/projects.yml`, `src/data/teaching.yml`, and `src/data/positions.yml` |
 | Filling the Gaps | `src/data/activities.yml`, served at `/filling-the-gaps/` and linked from the `/activities/` alias |
@@ -39,7 +39,7 @@ Create the production site with `npm run build` (output: `dist/`) and preview it
 
 Use one profile for the biography, contact details, portrait, and directory placement. The filename supplies the profile slug unless `person_slug` is set. Use `group` to place the profile in the directory, optional `order` to rank it within that group, and `listed: false` to keep its direct URL while omitting its directory card. The director identified by `director_slug` appears first in their group, followed by ordered profiles and then alphabetical profiles. Use `research_keywords` for the interests shown above the biography.
 
-Keep profile slugs stable. Projects use them in `professor`, courses in `instructors`, and activities in `profile_url` such as `/people/<slug>/`. Map publication author keys to profiles with `profile_slug` in `publication_authors.yml`. A profile's `author_key` matches `authors_tags` on publication entries. Carousel and poster records refer to the publication's stable `id` through `publication_id`.
+Keep profile slugs stable. Projects use them in `professor`, courses in `instructors`, and activities in `profile_url` such as `/people/<slug>/`. Publication entries use the profile slug in `authors_tags` by default. Set `author_key` in the person's Markdown only when the catalogue uses a different key. Add `author_label` for a searchable abbreviated name. Reserve `publication_authors.yml` for authors without a profile. Carousel and poster records refer to the publication's stable `id` through `publication_id`.
 
 ### News and activities
 
@@ -64,23 +64,23 @@ Save the original poster image and any PDF under `public/assets/posters/`. In `s
 The optional maintenance tools live in the local root `scripts/` folder, which is excluded from Git. If you have those tools, use the Scholar importer to collect proposals separately from the reviewed website catalogue.
 
 ```sh
-python3 scripts/update_publications_from_scholar.py --year 2026
+python3 scripts/publicaciones/scholar_from_profiles.py --year 2026
 ```
 
-When running the importer from a separate tools checkout, pass `--site-root /path/to/gaps-upm.github.io` to each command. Install the site's Node dependencies with `npm ci` in the website checkout. Use `--review-file` if you keep the review JSON in a different location.
+The launcher builds a temporary author list from the profiles for the original importer. Install the Python dependencies with `python3 -m pip install -r scripts/publicaciones/requirements.txt`. When running the importer from a separate tools checkout, pass `--site-root /path/to/gaps-upm.github.io` to each command. Install the site's Node dependencies with `npm ci` in the website checkout. Use `--review-file` if you keep the review JSON in a different location.
 
 Review `reviews/scholar-2026.md`, organised by researcher, and update the matching records in `reviews/scholar-2026.json`:
 
 - Keep `status: "pending"` if uncertain.
 - Set `status: "rejected"` for a namesake, unwanted record, or existing work under a different title. Rejections persist across later collections.
-- Set `status: "approved"` after checking the article. This also accepts `candidate_author_tags`. Optionally set `confirmed_author_tags` to override or complete them with keys from `src/data/publication_authors.yml`, for example `["camara", "blanco"]`.
+- Set `status: "approved"` after checking the article. This also accepts `candidate_author_tags`. Optionally set `confirmed_author_tags` to override or complete them with the author keys defined above, for example `["camara", "blanco"]`.
 - Correct a candidate's title, authors, venue, or URL if needed. Scholar can truncate author lists, so check the source before approving.
 
 Preview and then import approved records:
 
 ```sh
-python3 scripts/update_publications_from_scholar.py --year 2026 --apply --dry-run
-python3 scripts/update_publications_from_scholar.py --year 2026 --apply
+python3 scripts/publicaciones/scholar_from_profiles.py --year 2026 --apply --dry-run
+python3 scripts/publicaciones/scholar_from_profiles.py --year 2026 --apply
 ```
 
 Collection does not edit `src/data/publications.yml`. Import adds approved entries from the requested year, preserves existing records, validates YAML, creates a `.bak`, and marks approvals as `imported`; repeating the import does not add them again. Review files are outside the website's content directories.

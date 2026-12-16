@@ -9,7 +9,10 @@ links:
   url: https://portalcientifico.upm.es/es/ipublic/researcher/309177
 - label: Scholar
   url: https://scholar.google.es/citations?user=EilwjX0AAAAJ&hl=es&oi=ao
+- label: ORCID
+  url: https://orcid.org/0000-0003-1481-9087
 author_key: hernandez
+author_label: "Hernández Gómez, L. A."
 research_keywords:
   - Artificial Intelligence
   - Speech Technologies

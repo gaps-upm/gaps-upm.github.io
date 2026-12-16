@@ -9,12 +9,10 @@ interface Publication { id?: string; citation: string; authors_tags?: string[]; 
 const posters = readYaml<Poster[]>('posters.yml');
 const groups = readYaml<{year: number; items: Publication[]}[]>('publications.yml');
 const publications = new Map(groups.flatMap(group => group.items.filter(item => item.id).map(item => [item.id, {...item, year: group.year}] as const)));
-const authorProfiles = readYaml<{key: string; profile_slug?: string}[]>('publication_authors.yml');
 const people = await getCollection('people');
-const researchers = new Map(authorProfiles.flatMap(author => {
-  const person = people.find(person => person.id === author.profile_slug);
-  return person ? [[author.key, { name: String(person.data.title), url: `/people/${person.id}/` }] as const] : [];
-}));
+const researchers = new Map(people.map(({ id, data }) => [
+  data.author_key ?? id, { name: data.title, url: `/people/${id}/` },
+] as const));
 for (const poster of posters) {
   if (!publications.has(poster.publication_id)) throw new Error(`Missing publication for poster ${poster.id}`);
 }

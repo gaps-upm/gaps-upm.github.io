@@ -19,7 +19,7 @@ interface Props { person: CollectionEntry<'people'> }
 const { person } = Astro.props;
 const photo = person.data.photo ? await portraitSource(person.data.photo) : null;
 const role = person.data.role || peopleGroups.find(group => group.id === person.data.group)?.label;
-const authorKey = person.data.author_key;
+const authorKey = person.data.author_key ?? person.id;
 const recentPublications = publicationGroups
   .flatMap((group) => group.items.map((publication: any) => ({...publication, year: group.year})))
   .filter((publication) => authorKey && publication.authors_tags?.includes(authorKey))

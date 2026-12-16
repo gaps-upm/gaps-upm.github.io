@@ -19,7 +19,8 @@ const people = defineCollection({
     affiliation: z.string().optional(),
     email: z.string().optional(),
     photo: z.string().optional(),
-    author_key: z.string().optional(),
+    author_key: z.string().min(1).optional(),
+    author_label: z.string().min(1).optional(),
     links: z.array(z.object({ label: z.string(), url: z.string() })).default([]),
     research_keywords: z.array(z.string()).optional(),
   }),
@@ -37,22 +38,6 @@ const pages = defineCollection({
   }),
 });
 
-const research = defineCollection({
-  loader: glob({
-    base: './src/content/research',
-    pattern: '*.md',
-    generateId: ({ entry }) => entry.replace(/\.md$/, ''),
-  }),
-  schema: ({ image }) => z.object({
-    title: z.string().min(1),
-    description: z.string().optional(),
-    illustration: z.object({
-      src: image(),
-      alt: z.string().trim().min(1),
-    }).optional(),
-  }),
-});
-
 const talks = defineCollection({
   loader: glob({ base: './src/content/talks', pattern: '*.md' }),
   schema: z.object({
@@ -61,4 +46,4 @@ const talks = defineCollection({
   }),
 });
 
-export const collections = { people, pages, research, talks };
+export const collections = { people, pages, talks };

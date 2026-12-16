@@ -1,12 +1,19 @@
 ---
 title: Alba Garrido López
 person_slug: alba-garrido-lopez
+author_label: "Garrido López, A."
 group: phd_students
 email: alba.garrido.lopez@upm.es
 photo: "/src/assets/people/new_images/AGL.png"
 links:
 - label: Scholar
   url: https://scholar.google.com/citations?user=yMo2cLIAAAAJ&hl=en
+- label: UPM
+  url: https://portalcientifico.upm.es/es/ipublic/researcher/338133
+- label: OpenAlex
+  url: https://openalex.org/A5149295349
+- label: ORCID
+  url: https://orcid.org/0009-0006-7238-1473
 research_keywords:
   - Deep Generative Models,  Survival Analysis, Synthetic Data Generation
 ---

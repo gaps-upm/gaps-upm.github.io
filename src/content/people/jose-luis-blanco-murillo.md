@@ -11,5 +11,8 @@ links:
   url: https://scholar.google.es/citations?user=J-zt09cAAAAJ&hl=es&oi=ao
 - label: Web
   url: https://jlblancoupm.github.io/
+- label: ORCID
+  url: https://orcid.org/0000-0003-1659-0140
 author_key: blanco
+author_label: "Blanco Murillo, J. L."
 ---

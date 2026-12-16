@@ -1,5 +1,71 @@
 - year: 2026
   items:
+    - id: natural-language-interface-autonomous-multi-robot-coordination-water
+      authors_tags:
+        - parras
+      citation: S Gidwani, CAO Toro, R Haldy, J Parras, Á Gutiérrez (2026). **A Natural Language Interface for Autonomous Multi-Robot Coordination in Water Surface Simulations.** *2026 17th APCA International Conference on Automatic Control and Soft …, 2026.*
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AQcxu7MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:M05iB0D1s5AC
+    - id: capturing-heterogeneity-sickle-cell-disease-comparison-federated-learning
+      authors_tags:
+        - parras
+        - apellaniz
+      citation: 'S Reidel, P Apellaniz, M Paraskeva, AC Gimbert, R Colombatti,  (2026). **Capturing heterogeneity in sickle cell disease: A comparison of federated learning strategies for kidney-injury-related synthetic data.** *Blood 148, 6094, 2026.*'
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AQcxu7MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:g5m5HwL7SMYC
+    - id: leveraging-biased-fedsds-as-federated-learning-strategy-research
+      authors_tags:
+        - parras
+      citation: F Casadei, P A Apellániz, L Carota, G Asti, MG Della Porta, J Parras,  (2026). **Leveraging biased FedSDS as a federated learning strategy for research on non-IID multi-disorder studies.** *Scientific Reports, 2026.*
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AQcxu7MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:2P1L_qKh6hAC
+    - id: how-predictable-are-daily-physical-activity-trajectories-deep
+      authors_tags:
+        - camara
+      citation: M Cámara, R Wang, M Matabuena (2026). **How Predictable Are Daily Physical Activity Trajectories? A Deep Functional Mixed-Effects Analysis of NHANES Accelerometry.** *stat 1050, 16, 2026.*
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=muINbiEAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=muINbiEAAAAJ:mVmsd5A6BfQC
+    - id: invertible-transport-between-sample-only-distributions-via-projected
+      authors_tags:
+        - blanco
+        - gutierrez-navarro
+        - gutierrez-garcia
+      citation: J Gutiérrez, V Gutiérrez-García, JL Blanco-Murillo (2026). **Invertible Transport Between Sample-Only Distributions via Projected Characteristic Functions.** *arXiv preprint arXiv:2611.26187, 2026.*
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J-zt09cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J-zt09cAAAAJ:UmS_249rOGwC
+    - id: recoco-from-patches-compositions-visual-representation-learning
+      authors_tags:
+        - blanco
+        - gutierrez-navarro
+      citation: 'J Gutiérrez, S Zadtootaghaj, JL Blanco-Murillo, S Atito (2026). **ReCoCo: From Patches to Compositions for Visual Representation Learning.** *arXiv preprint arXiv:2611.24806, 2026.*'
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J-zt09cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J-zt09cAAAAJ:DyXnQzXoVgIC
+    - id: 2zec-spectrally-regularized-truncation-impulse-responses
+      authors_tags:
+        - marcos
+        - camara
+        - daza
+      citation: 'F Marcos-Macías, MP Daza-Llin, M Cámara, JL Blanco (2026). **2ZeC: spectrally-regularized truncation of impulse responses.** *arXiv preprint arXiv:2612.12656, 2026.*'
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QM-zcTYAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=QM-zcTYAAAAJ:qjMakFHDy7sC
+    - id: censoring-aware-deep-learning-patient-level-causal-survival
+      authors_tags:
+        - alba-garrido-lopez
+        - almodovar
+        - elizo
+        - parras
+        - apellaniz
+      citation: A Almodóvar, M Elizo, JZ Benoit-Perejon, A Garrido, PA Apellániz, S Zazo,  (2026). **Censoring-aware deep learning for patient-level causal survival analysis in medical data.** *Artificial Intelligence in Medicine, 103585, 2026.*
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=yMo2cLIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=yMo2cLIAAAAJ:9yKSN-GCB0IC
     - id: ddsp-framework-adaptive-room-equalization
       topics:
         - audio
@@ -13,9 +79,8 @@
           - Adaptive filtering
         basis: abstract
         source: https://arxiv.org/abs/2606.22563
-        note: Adaptive audio equalization; automatic differentiation does not by itself
-          imply a generative model.
-      authors_tags: [camara, marcos]
+        note: Adaptive audio equalization; automatic differentiation does not by itself imply a generative model.
+      authors_tags: [camara, marcos, daza]
       citation: "F Marcos-Macías, MP Daza-Llin, M Cámara, JL Blanco (2026). **A DDSP Framework for Adaptive Room Equalization.** *arXiv preprint arXiv:2606.22563, 2026.*"
       links:
         - label: Scholar
@@ -95,9 +160,8 @@
           - Physical modelling
         basis: abstract
         source: https://arxiv.org/abs/2606.04943
-        note: Differentiable physical vocal-tract modelling rather than generic
-          generative ML.
-      authors_tags: [camara, marcos]
+        note: Differentiable physical vocal-tract modelling rather than generic generative ML.
+      authors_tags: [camara, marcos, daza]
       citation: "M Cámara, MP Daza-Llin, F Marcos-Macías, JL Blanco (2026). **Differentiable Articulatory Copy-Synthesis of Biphonic Singing.** *arXiv preprint arXiv:2606.04943, 2026.*"
       links:
         - label: Scholar
@@ -120,9 +184,7 @@
           - Differential privacy
         basis: abstract
         source: https://arxiv.org/abs/2606.07640
-        note: Image fidelity, utility and privacy evaluation, including medical image
-          datasets. The federated topic also covers privacy; federated training itself
-          is not asserted.
+        note: Image fidelity, utility and privacy evaluation, including medical image datasets. The federated topic also covers privacy; federated training itself is not asserted.
       authors_tags: [almodovar, apellaniz, parras, zazo]
       citation: "BA Galende, A Almodóvar, PA Apellániz, J Parras, S Uribe, S Zazo (2026). **No Free Lunch for Synthetic Images under Data Scarcity Conditions.** *arXiv preprint arXiv:2606.07640, 2026.*"
       links:
@@ -143,9 +205,8 @@
           - Classifier-based estimation
         basis: abstract
         source: https://arxiv.org/abs/2606.16411
-        note: An estimator/evaluation contribution, with synthetic tabular data as
-          application; not a new generator.
-      authors_tags: [almodovar, apellaniz, parras, zazo]
+        note: An estimator/evaluation contribution, with synthetic tabular data as application; not a new generator.
+      authors_tags: [almodovar, apellaniz, parras, zazo, alba-garrido-lopez, elizo]
       citation: "A Garrido, A Almodóvar, M Elizo, PA Apellániz, S Zazo, J Parras (2026). **Not all Jensen-Shannon Divergence Estimators are Equal.** *arXiv preprint arXiv:2606.16411, 2026.*"
       links:
         - label: Scholar
@@ -160,8 +221,7 @@
           - Sickle cell disease characterization
         methods: []
         basis: title
-        note: Clinical topic is supported by the title. No ML or federated method is
-          assigned without a confirmed abstract.
+        note: Clinical topic is supported by the title. No ML or federated method is assigned without a confirmed abstract.
       authors_tags: [apellaniz, parras, zazo]
       citation: "A Idrizovic, MJM Traets, AC Gimbert, S Reidel, S van der Veen,  (2026). **Novel oxygenscan parameters differentiate unique hemolytic and inflammatory profiles associated with sickle cell disease genotypes.** *Scientific Reports, 2026.*"
       links:
@@ -181,8 +241,7 @@
           - Screen-space reflections
         basis: abstract
         source: https://www.sciencedirect.com/science/article/pii/S0141118726003585
-        note: Underwater sensing simulation; neither speech processing nor a learned
-          generative model.
+        note: Underwater sensing simulation; neither speech processing nor a learned generative model.
       authors_tags: [parras]
       citation: "CA Ortiz-Toro, R Saldaña-Esteban, J Parras, Á Gutiérrez (2026). **Real-time sonar simulation for UUVs using rasterization and omnidirectional screen space reflections.** *Applied Ocean Research 176, 105276, 2026.*"
       links:
@@ -200,8 +259,7 @@
           - Corpus analysis
         basis: title
         source: https://arxiv.org/abs/2606.23232
-        note: Title supports the acoustic corpus study. More specific statistical
-          methods await an abstract review.
+        note: Title supports the acoustic corpus study. More specific statistical methods await an abstract review.
       authors_tags: [blanco, camara]
       citation: "M Cámara, JL Blanco, JI Godino-Llorente, JY Choi, S Shattuck-Hufnagel (2026). **Word Lengthening as a Function of Utterance Position: A Multi-Corpus Study.** *arXiv preprint arXiv:2606.23232, 2026.*"
       links:
@@ -241,8 +299,7 @@
         methods:
           - Interpretable machine learning
         basis: title
-        note: Electrochemical diagnostics is the application area; specific
-          architectures are not inferred.
+        note: Electrochemical diagnostics is the application area; specific architectures are not inferred.
       authors_tags: [almodovar, apellaniz, parras]
       citation: "Z Warren, F Cuasquer, R Sanchez, PA Apellániz, A Almodóvar, J Parras,  (2026). **Real‐Time, Interpretable Diagnostics for Solid‐State Batteries via Machine Learning on In Situ Impedance Spectra.** *Battery Energy 5 (3), e70122, 2026.*"
       links:
@@ -263,30 +320,12 @@
           - Metric-space statistics
         basis: abstract
         source: https://arxiv.org/abs/2605.02693
-        note: Statistical learning contribution with digital-health evaluation; not
-          generative or causal modelling.
+        note: Statistical learning contribution with digital-health evaluation; not generative or causal modelling.
       authors_tags: [camara]
       citation: "M Matabuena, M Cámara (2026). **Random-Effects Algorithm for Random Objects in Metric Spaces.** *arXiv preprint arXiv:2605.02693, 2026.*"
       links:
         - label: Scholar
           url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=muINbiEAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=muINbiEAAAAJ:YOwf2qJgpHMC
-
-    - id: peer-reviewed-technical-communication
-      topics:
-        - other
-      research:
-        area: other
-        tasks: []
-        methods: []
-        basis: needs-source
-        note: This wording may be a publication-type heading rather than a paper title.
-          Keep the reviewed bibliographic record, but leave its topic unresolved until
-          the source is confirmed.
-      authors_tags: [fernandez, parras, zazo]
-      citation: "FF Salvador, J Parras, S Zazo (2026). **Attentive Neural Processes for Fast Trajectory Prediction in Underwater Acoustic Networks.** *Google Scholar.*"
-      links:
-        - label: Scholar
-          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=kNhqGMwAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=kNhqGMwAAAAJ:wMgC3FpKEyYC
 
     - id: optimizing-ai-models-haematological-malignancies-federated-learning-simulations
       topics:
@@ -304,8 +343,7 @@
           - Logistic regression
         basis: abstract
         source: https://patricia-a-apellaniz.github.io/publications/
-        note: Author-provided abstract describes federated DeepSurv and logistic
-          regression in hematology.
+        note: Author-provided abstract describes federated DeepSurv and logistic regression in hematology.
       authors_tags: [apellaniz, parras, zazo]
       citation: "L Carota, F Casadei, G Asti, D Piscia, S D'Amico, R Biondi, C Sala, C Rollo, T Sanavia, P Fariselli, S Zazo, P A Apellániz, J Parras, C Merleau Nono, F Alvarez García, M Della Porta, E Giampieri, G Castellani (2026). **Optimizing AI models for haematological malignancies with federated learning: simulations and experiments.** *Physica Medica: European Journal of Medical Physics 142, 2026.*"
       links:
@@ -343,8 +381,7 @@
           - Mortality prediction
         methods: []
         basis: title
-        note: Predictive biomedical task is clear; the specific model is left
-          unspecified pending source confirmation.
+        note: Predictive biomedical task is clear; the specific model is left unspecified pending source confirmation.
       authors_tags: [camara]
       citation: "DD Ghosal, C Correa, M Cámara (2026). **From Physical Activity to Spirometry (as a Curve): A Combined Model for Mortality Prediction.** *Google Scholar.*"
       links:
@@ -364,9 +401,8 @@
           - Federated learning
         basis: title
         source: https://iptc.upm.es/publications/experimenting-federated-ai-models-for-hematological-diseases/
-        note: Institutional record confirms the field and publication; specific model
-          families are not assumed.
-      authors_tags: [ apellaniz]
+        note: Institutional record confirms the field and publication; specific model families are not assumed.
+      authors_tags: [apellaniz, almodovar, parras]
       citation: "D Piscia, PA Apellániz, S D'Amico, R Biondi, C Sala¹, NSC Merleau,  (2026). **Experimenting Federated AI Models for Hematological Diseases.** *Artificial Intelligence for Biomedical Data: First International Workshop …, 2026.*"
       links:
         - label: Scholar
@@ -387,8 +423,7 @@
           - Variational autoencoders
         basis: abstract
         source: https://www.sciencedirect.com/science/article/pii/S0010482526001204
-        note: Federated synthetic-data sharing for survival analysis, supported by SAVAE
-          and VAE-BGM.
+        note: Federated synthetic-data sharing for survival analysis, supported by SAVAE and VAE-BGM.
       authors_tags: [apellaniz, parras, zazo]
       citation: "PA Apellániz, J Parras, S Zazo (2026). **Enhancing survival analysis through federated learning in non-IID and scarce data scenarios.** *Computers in Biology and Medicine 204, 111558, 2026.*"
       links:
@@ -409,8 +444,7 @@
           - Decision-aware learning
         basis: abstract
         source: https://arxiv.org/abs/2605.16989
-        note: Causal decision methodology; treatment selection alone does not establish
-          a clinical experiment.
+        note: Causal decision methodology; treatment selection alone does not establish a clinical experiment.
       authors_tags: [almodovar, parras]
       citation: "T Garriga, A Almodóvar, A Brando, G Sanz, ES de Cambra, J Parras (2026). **Decision-Aware Proximal Bridge Learning for Optimal Treatment Selection.** *arXiv preprint arXiv:2605.16989, 2026.*"
       links:
@@ -428,13 +462,15 @@
         methods:
           - Attentive neural processes
         basis: title
-        note: Underwater acoustic networks are a sensing/communications application, not
-          speech or audio synthesis.
+        note: Underwater acoustic networks are a sensing/communications application, not speech or audio synthesis.
       authors_tags: [fernandez, parras, zazo]
       citation: "FF Salvador, J Parras, S Zazo (2026). **Attentive Neural Processes for Fast Trajectory Prediction in Underwater Acoustic Networks.** *IEEE Journal of Oceanic Engineering, 2026.*"
       links:
         - label: Scholar
           url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AQcxu7MAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:GnPB-g6toBAC
+
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=kNhqGMwAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=kNhqGMwAAAAJ:wMgC3FpKEyYC
 
     - id: evaluation-hybrid-annotation-workflows-high-ambiguity-spatiotemporal-video
       topics:
@@ -450,14 +486,17 @@
           - Vision-language models
         basis: abstract
         source: https://arxiv.org/abs/2510.21798
-        note: Human verification and AI pre-annotations for temporal video labels; no
-          image segmentation task is asserted.
-      authors_tags: [gutierrez-navarro]
+        note: Human verification and AI pre-annotations for temporal video labels; no image segmentation task is asserted.
+      authors_tags: [gutierrez-navarro, gutierrez-garcia, blanco]
       citation: "J Gutiérrez, V Gutiérrez-García, Á Mora-Sánchez, S Rodríguez-Jiménez,  (2026). **An Evaluation of Hybrid Annotation Workflows on High-Ambiguity Spatiotemporal Video Footage.** *arXiv preprint arXiv:2510.21798, 2026.*"
       links:
         - label: Scholar
           url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=wT7WzX8AAAAJ&pagesize=30&sortby=pubdate&citation_for_view=wT7WzX8AAAAJ:UeHWp8X0CEIC
 
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J-zt09cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J-zt09cAAAAJ:SIv7DqKytYAC
+      aliases:
+        - ai boosted video annotation assessing the process enhancement
     - id: panc
       topics:
         - vision
@@ -470,8 +509,7 @@
           - Spectral graph partitioning
         basis: abstract
         source: https://arxiv.org/abs/2602.06912
-        note: A training-free spectral segmentation method with anchor priors, not a
-          generic neural classifier.
+        note: A training-free spectral segmentation method with anchor priors, not a generic neural classifier.
       authors_tags: [gutierrez-navarro, gutierrez-garcia, blanco]
       citation: "Gutiérrez, J., Gutiérrez-García, V., & Blanco-Murillo, J. L. (2026). **PANC: Prior-Aware Normalized Cut via Anchor-Augmented Token Graphs.** *arXiv preprint arXiv:2602.06912.*"
       links:
@@ -497,29 +535,75 @@
           - AI-assisted annotation
         basis: title
         source: https://jgnav.github.io/data/ICML26_workshop.pdf
-        note: The linked PDF was unavailable during review. Only the task and assistance
-          setting stated in the title are assigned.
+        note: The linked PDF was unavailable during review. Only the task and assistance setting stated in the title are assigned.
       authors_tags: [gutierrez-navarro, gutierrez-garcia, blanco]
       citation: "Gutiérrez, J., Gutiérrez-García, V., & Blanco-Murillo, J. L. (2026). **Does AI Assistance Preserve or Collapse Disagreement?   A Study of Pre-Annotations in Ambiguous Video Labeling** *ICML 2026 Workshop.*"
       links:
         - label: PDF
           url: https://jgnav.github.io/data/ICML26_workshop.pdf
 
+  author_updates:
+    blanco:
+      updated_at: '2026-12-16T11:40:31+00:00'
+      added: 2
+    alba-garrido-lopez:
+      updated_at: '2026-12-16T11:37:03+00:00'
+      added: 1
+    almodovar:
+      updated_at: '2026-12-16T11:39:20+00:00'
+      added: 1
+    marcos:
+      updated_at: '2026-12-16T11:39:29+00:00'
+      added: 1
+    gutierrez-navarro:
+      updated_at: '2026-12-16T11:58:17+00:00'
+      added: 1
+    camara:
+      updated_at: '2026-12-16T11:58:39+00:00'
+      added: 1
+    daza:
+      updated_at: '2026-12-16T12:01:15+00:00'
+      added: 1
+    elizo:
+      updated_at: '2026-12-16T12:01:20+00:00'
+      added: 1
+    parras:
+      updated_at: '2026-12-16T12:03:47+00:00'
+      added: 3
+    apellaniz:
+      updated_at: '2026-12-16T12:04:19+00:00'
+      added: 1
 - year: 2025
   items:
+    - id: enabling-scalable-manufacturable-large-scale-antenna-arrays-through
+      authors_tags:
+        - blanco
+      citation: S Loza-Morcillo, JL Blanco-Murillo (2025). **Enabling Scalable and Manufacturable Large-Scale Antenna Arrays Through Hexagonal Subarray Implementation over Goldberg Polyhedra.** *Electronics 14 (23), 4618, 2025.*
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J-zt09cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J-zt09cAAAAJ:PkcyUWeTMh0C
+    - id: interpretable-clinical-classification-kolmogorov-arnold-networks
+      authors_tags:
+        - alba-garrido-lopez
+        - almodovar
+        - apellaniz
+        - parras
+        - zazo
+      citation: A Almodóvar, PA Apellániz, A Garrido, F Fernández-Salvador, S Zazo,  (2025). **Interpretable Clinical Classification with Kolmogorov-Arnold Networks.** *arXiv preprint arXiv:2509.16750, 2025.*
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=yMo2cLIAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=yMo2cLIAAAAJ:u5HHmVD_uO8C
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3rVo9hUAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=3rVo9hUAAAAJ:ufrVoPGSRksC
+
+      aliases:
+        - interpretable clinical classification with kolgomorov arnold networks
     - id: neural-audio-synthesis-sound-effects-scope-review
       authors_tags: [camara, marcos, blanco]
       citation: "M Cámara, F Marcos, AR Bargum, C Erkut, J Reiss, JL Blanco (2025). **Neural Audio Synthesis for Sound Effects: A Scope Review.** *IEEE Transactions on Audio, Speech and Language Processing, 2025.*"
       links:
         - label: Scholar
           url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=muINbiEAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=muINbiEAAAAJ:ULOm3_A8WrAC
-
-    - id: interpretable-clinical-classification-kolgomorov-arnold-networks
-      authors_tags: [almodovar, apellaniz, parras, zazo]
-      citation: "A Almodóvar, PA Apellániz, A Garrido, F Fernández-Salvador, S Zazo,  (2025). **Interpretable clinical classification with kolgomorov-arnold networks.** *arXiv preprint arXiv:2509.16750, 2025.*"
-      links:
-        - label: Scholar
-          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3rVo9hUAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=3rVo9hUAAAAJ:ufrVoPGSRksC
 
     - id: development-implementation-validation-open-source-federated-learning-platform
       authors_tags: [almodovar, apellaniz, parras, zazo]
@@ -536,7 +620,7 @@
           url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3rVo9hUAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=3rVo9hUAAAAJ:Se3iqnhoufwC
 
     - id: deep-survival-analysis-multimodal-medical-data-parametric-probabilistic
-      authors_tags: [almodovar, apellaniz, parras, zazo]
+      authors_tags: [almodovar, apellaniz, parras, zazo, alba-garrido-lopez]
       citation: "A Garrido, A Almodóvar, PA Apellániz, J Parras, S Zazo (2025). **Deep Survival Analysis in Multimodal Medical Data: A Parametric and Probabilistic Approach with Competing Risks.** *arXiv preprint arXiv:2507.07804, 2025.*"
       links:
         - label: Scholar
@@ -566,10 +650,13 @@
     - id: santi-RADARCONF25
       authors_tags: [blanco, loza-morcillo]
       citation: "Loza-Morcillo, S., & Blanco-Murillo, J. L. (2025). **Advanced beam steering and topological optimization in large-scale antenna arrays through hexagonal subarray implementation over Goldberg polyhedral configurations.** *Accepted at RADARCONF25.*"
-    
     - authors_tags: [blanco, loza-morcillo]
       citation: "Loza-Morcillo, S., & Blanco-Murillo, J. L. (2025). **Enabling scale economies for large-scale antenna arrays with physically manufacturable hexagonal subarrays in Goldberg Polyhedra configurations.** *Accepted at RADARCONF25.*"
-    
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J-zt09cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J-zt09cAAAAJ:wvYxNZNCP7wC
+      aliases:
+        - enabling scale economies for large scale antenna arrays with physically manufacturable hexagonal subarrays in goldberg polyhedral configurations
     - id: decaflow
       authors_tags: [almodovar, parras, zazo]
       citation: "Almodóvar, A., Javaloy, A., Parras, J., Zazo, S., & Valera, I. (2025). **DeCaFlow: A Deconfounding Causal Generative Model.** *Advances in Neural Information Processing Systems, 38, SPOTLIGHT.*"
@@ -647,8 +734,39 @@
           url: https://asmp-eurasipjournals.springeropen.com/articles/10.1186/s13636-025-00414-5
         - label: Scholar
           url: https://scholar.google.es/citations?view_op=view_citation&hl=es&user=muINbiEAAAAJ&sortby=pubdate&citation_for_view=muINbiEAAAAJ:Zph67rFs4hoC
+  author_updates:
+    alba-garrido-lopez:
+      updated_at: '2026-12-16T11:37:03+00:00'
+      added: 1
+    almodovar:
+      updated_at: '2026-12-16T11:39:04+00:00'
+      added: 1
+    blanco:
+      updated_at: '2026-12-16T11:40:31+00:00'
+      added: 3
 - year: 2024
   items:
+    - id: explainable-drug-repurposing-via-path-based-knowledge-graph
+      authors_tags:
+        - parras
+      citation: A Jiménez, MJ Merino, J Parras, S Zazo (2024). **Explainable drug repurposing via path based knowledge graph completion.** *Scientific Reports 14 (1), 16587, 2024.*
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AQcxu7MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:mVmsd5A6BfQC
+    - id: nausim-un-simulador-de-codigo-abierto-para-el
+      authors_tags:
+        - parras
+      citation: 'CAO Toro, CC Collado, DM Salinas, DC García, KLG Suárez, PO Roth,  (2024). **NauSim: Un simulador de código abierto para el control, desarrollo y despliegue de drones submarinos.** *Jornadas de Automática, 2024.*'
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AQcxu7MAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:M3NEmzRMIkIC
+    - id: del-visual-al-auditivo-sonorizaci-de-escenas-guiada
+      authors_tags:
+        - blanco
+      citation: "M Sánchez, L Fernández, J Arias, M Cámara, G Comini, A Gabrys,  (2024). **Del Visual al Auditivo: Sonorizaci\\'on de Escenas Guiada por Imagen.** *arXiv preprint arXiv:2402.01385, 2024.*"
+      links:
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J-zt09cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J-zt09cAAAAJ:SnGPuo6Feq8C
     - id: synthetic-tabular-data-validation-divergence-based-approach
       authors_tags: [apellaniz, parras, zazo]
       citation: "PA Apellániz, A Jiménez, BA Galende, J Parras, S Zazo (2024). **Synthetic tabular data validation: A divergence-based approach.** *Ieee Access 12, 103895-103907, 2024.*"
@@ -671,7 +789,7 @@
           url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=3rVo9hUAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=3rVo9hUAAAAJ:LkGwnXOMwfcC
 
     - id: mosaic-artificial-intelligence-based-framework-multimodal-analysis-classification
-      authors_tags: [apellaniz]
+      authors_tags: [apellaniz, parras]
       citation: "S D'Amico, L Dall’Olio, C Rollo, P Alonso, I Prada-Luengo, D Dall’Olio,  (2024). **MOSAIC: an artificial intelligence–based framework for multimodal analysis, classification, and personalized prognostic assessment in rare cancers.** *JCO Clinical Cancer Informatics 8, e2400008, 2024.*"
       links:
         - label: Scholar
@@ -713,14 +831,14 @@
           url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AQcxu7MAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:TQgYirikUcIC
 
     - id: cr-savae-parametric-method-survival-analysis-competing-risks
-      authors_tags: [apellaniz, parras,zazo]
+      authors_tags: [apellaniz, parras, zazo]
       citation: "PA Apellániz, J Parras, S Zazo (2024). **CR-SAVAE: A Parametric Method for Survival Analysis with Competing Risks.** *2024 32nd European Signal Processing Conference (EUSIPCO), 1526-1530, 2024.*"
       links:
         - label: Scholar
           url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=AQcxu7MAAAAJ&pagesize=30&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:IWHjjKOFINEC
 
     - id: improved-tabular-data-generator-vae-gmm-integration
-      authors_tags: [apellaniz, parras,zazo]
+      authors_tags: [apellaniz, parras, zazo]
       citation: "PA Apellaniz, J Parras, S Zazo (2024). **An Improved Tabular Data Generator with VAE-GMM Integration.** *2024 32nd European Signal Processing Conference (EUSIPCO), 2024.*"
       links:
         - label: Scholar
@@ -751,6 +869,13 @@
     - id: biological-informed
       authors_tags: [camara, blanco]
       citation: "Cámara, M., & Blanco, J. L. (2024). **Biologically Informed Neural Speech Synthesis.** *In Proc. IberSPEECH 2024 (pp. 261-265).*"
+  author_updates:
+    blanco:
+      updated_at: '2026-12-16T11:40:31+00:00'
+      added: 1
+    parras:
+      updated_at: '2026-12-16T12:03:47+00:00'
+      added: 2
 - year: 2023
   items:
     - id: study-development-video-annotation-support-system-agnostic-image
@@ -788,6 +913,10 @@
       links:
         - label: Scholar
           url: https://scholar.google.es/citations?view_op=view_citation&hl=en&user=muINbiEAAAAJ&sortby=pubdate&citation_for_view=muINbiEAAAAJ:5nxA0vEk-isC
+        - label: Scholar
+          url: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=J-zt09cAAAAJ&pagesize=100&sortby=pubdate&citation_for_view=J-zt09cAAAAJ:QUX0mv85b1cC
+      aliases:
+        - arxiv:2310.15663
     - authors_tags: [camara, blanco, marcos, yague]
       citation: "Marcos, F., Tamaki, R., Cámara, M., Yagüe, V., & Blanco, J. L. (2023). **IA Para el Mantenimiento Predictivo en Canteras: Modelado.** *Congreso Español de Acústica (TECNIACÚSTICA).*"
       links:
@@ -843,6 +972,10 @@
           url: https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&pagesize=80&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:M3ejUd6NZC8C
         - label: Code
           url: https://github.com/jparras/mpc_linear
+  author_updates:
+    blanco:
+      updated_at: '2026-12-16T11:40:31+00:00'
+      added: 1
 - year: 2022
   items:
     - id: multi-modal-analysis-federated-learning-approach-classification-personalized
@@ -1035,6 +1168,8 @@
           url: https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&pagesize=80&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:hqOjcs7Dif8C
         - label: Code
           url: https://github.com/dabalda/drl_for_natural_disaster_monitoring
+      distinct_from:
+        - 07053a1da2031d0d0d064cccd4d175f2727a9e255a4bb147ce57c49667335b20
     - authors_tags: [parras, zazo]
       citation: "Parras, J., Zazo, S., Pérez-Álvarez, I. A., & Sanz González, J. L. (2019). **Model free localization with Deep Neural Architectures by means of an underwater WSN.** *Sensors, 19(16), 3530.*"
       links:
@@ -1086,6 +1221,16 @@
           url: https://github.com/jparras/backoff_attack_csma
 - year: 2017
   items:
+    - id: obstructive-sleep-apnea-women-study-speech-craniofacial-characteristics
+      authors_tags:
+        - eduardo-lopez-gonzalo
+      citation: 'Marina Tyan, Fernando Espinoza-Cuadros, Rubén Fernández Pozo, Doroteo Toledano, Eduardo Lopez Gonzalo, Jose Daniel Alcazar Ramirez, Luis Alfonso Hernandez Gomez (2017). **Obstructive Sleep Apnea in Women: Study of Speech and Craniofacial Characteristics.** *JMIR mHealth and uHealth.*'
+      links:
+        - label: DOI
+          url: https://doi.org/10.2196/mhealth.8238
+      sources:
+        - ORCID
+        - Crossref
     - citation: "Bibert, S., Bratschi, M. W., Aboagye, S. Y., Collinet, E., Scherr, N., Yeboah-Manu, D., ... & Bochud, P. Y. (2017). **Susceptibility to *Mycobacterium ulcerans* disease (Buruli ulcer) is associated with IFNG and iNOS gene polymorphisms.** *Frontiers in Microbiology, 8, 1903.*"
     - authors_tags: [hernandez]
       citation: "Cardillo, E., di Prátula, P., Terny, S., Hernandez, L., Sola, M., & Frechero, M. A. (2017, September). **Fisicoquímica de conductores iónicos: síntesis y caracterización de nuevos materiales amigables con el medio ambiente para la generación de energía limpia.** *IV Congreso Internacional Científico y Tecnológico - CONCYT 2017.*"
@@ -1102,6 +1247,10 @@
           url: https://scholar.google.es/citations?view_op=view_citation&hl=es&user=AQcxu7MAAAAJ&pagesize=80&sortby=pubdate&citation_for_view=AQcxu7MAAAAJ:LkGwnXOMwfcC
         - label: Code
           url: https://github.com/jparras/pursuit_evasion
+  author_updates:
+    eduardo-lopez-gonzalo:
+      updated_at: '2026-12-16T14:14:56+00:00'
+      added: 1
 - year: 2016
   items:
     - authors_tags: [hernandez]
