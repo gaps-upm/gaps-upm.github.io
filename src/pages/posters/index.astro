@@ -28,7 +28,7 @@ for (const poster of posters) {
       {posters.map((poster) => <article class="poster-card" id={poster.id}>
         <div class="poster-mount">
           <a class="poster-open" href={poster.image} data-poster={poster.id} aria-label={`Explore poster: ${poster.title}`}>
-            <img src={poster.thumbnail} alt={`${poster.title} — research poster`} loading="lazy" draggable="false" />
+            <img src={import.meta.env.DEV ? poster.image : poster.thumbnail} alt={`${poster.title} — research poster`} loading="lazy" draggable="false" />
           </a>
         </div>
         <template data-poster-details={poster.id}>

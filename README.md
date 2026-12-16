@@ -51,7 +51,13 @@ Filling the Gaps entries live in `sessions` and use quoted `YYYY-MM-DD` dates. T
 
 Add a Markdown file in `src/content/research/` using a unique filename. Astro generates a route from that filename, and the frontmatter `title` supplies the main heading and browser title. Use `src/assets/research/` for illustrations and `src/assets/people/` for portraits. For a profile portrait, set `photo` to a source path such as `/src/assets/people/example.jpg`. Set `illustration.src` relative to the research Markdown file and provide `illustration.alt`, or use a relative Markdown image link in the body.
 
-Logos and legacy fixed-URL images live in `public/images/`. Keep original posters, thumbnails, and PDFs in `public/assets/posters/` and reference them with `/assets/posters/...` URLs. The poster viewer uses the linked publication for citations and resource links. If you have the local maintenance tools, run `node scripts/generate_poster_thumbnails.mjs` to regenerate gallery previews.
+Logos and legacy fixed-URL images live in `public/images/`.
+
+### Posters
+
+Save the original poster image and any PDF under `public/assets/posters/`. In `src/data/posters.yml`, set `image` and optional `pdf` to their `/assets/posters/...` URLs. Set `thumbnail` to a unique `/assets/posters/thumbnails/<filename>.webp` URL and use `publication_id` to link the poster to its publication.
+
+`npm run build` generates missing or changed thumbnails and reuses cached previews for unchanged images. The build writes the previews directly to the published output. When editing with `npm run dev`, the gallery uses the original images so new posters appear immediately. Use `npm run preview` after building to check the generated previews.
 
 ## Reviewing new Scholar publications
 
