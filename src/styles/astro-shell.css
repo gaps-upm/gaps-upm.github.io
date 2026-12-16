@@ -132,8 +132,8 @@ body:has(.home-wave-backdrop) #main {
   z-index: 1;
 }
 
-@media (max-width: 900px) {
-  .home-sinc-svg { display: none; }
+@media (max-width: 1680px) {
+  .home-wave-backdrop { display: none; }
 }
 
 @media (max-width: 760px) {

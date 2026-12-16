@@ -11,6 +11,10 @@ links:
   url: http://jparras.github.io
 - label: Scholar
   url: https://scholar.google.es/citations?user=AQcxu7MAAAAJ&hl=es
+- label: ORCID
+  url: https://orcid.org/0000-0002-7028-3179
+author_key: parras
+author_label: "Parras Moral, J."
 ---
 
 Juan Parras is an Associate Professor (Profesor Contratado Doctor) at Universidad Politécnica de Madrid (UPM), where he has worked since 2015. He holds a PhD in Telecommunication Technologies and Systems (UPM, 2020, Cum Laude, International Mention), a Master's in Telecommunications Engineering (UPM, 2016, GPA 9.11, awarded for Excellent Academic Performance), and a Bachelor's in Telecommunication Technologies Engineering (Universidad de Jaén, 2014, GPA 9.59, Best Academic Record).
@@ -22,4 +26,3 @@ Juan also plays a significant role in education, including teaching at UPM since
 Finally, Juan has been recognized with several distinctions, including the Best Signal Processing Thesis from the Spanish Chapter of IEEE in Communications and Signal Processing.
 
 **Research keywords**
-

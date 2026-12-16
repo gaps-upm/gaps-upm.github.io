@@ -11,4 +11,8 @@ links:
   url: https://aalmodovares.github.io/
 - label: Scholar
   url: https://scholar.google.com/citations?user=3rVo9hUAAAAJ&hl=en
+- label: ORCID
+  url: https://orcid.org/0009-0006-0900-4026
+author_key: almodovar
+author_label: "Almodóvar Espeso, A."
 ---

@@ -7,4 +7,6 @@ photo: "/src/assets/people/new_images/MAGI.png"
 links:
 - label: UPM
   url: https://portalcientifico.upm.es/es/ipublic/researcher/304656
+- label: ORCID
+  url: https://orcid.org/0000-0002-5121-6085
 ---

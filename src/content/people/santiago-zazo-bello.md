@@ -9,4 +9,6 @@ links:
   url: https://portalcientifico.upm.es/es/ipublic/researcher/309899
 - label: Scholar
   url: https://scholar.google.es/citations?user=kNhqGMwAAAAJ&hl=es&oi=ao
+author_key: zazo
+author_label: "Zazo Bello, S."
 ---

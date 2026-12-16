@@ -9,6 +9,12 @@ links:
   url: https://jgnav.github.io/
 - label: Scholar
   url: https://scholar.google.es/citations?user=wT7WzX8AAAAJ&hl=es&authuser=1
+- label: ORCID
+  url: https://orcid.org/0009-0001-6827-5153
+author_key: gutierrez-navarro
+author_label: "Gutiérrez Navarro, J."
+research_keywords:
+  - Computer Vision, Self-Supervised Learning, Manifold Geometry
 ---
 I am a teaching assistant and Ph.D. candidate at Universidad
 Politécnica de Madrid (UPM), supervised by Dr. José Luis Blanco
@@ -23,6 +29,3 @@ industrial applications.
 I work in the field of Computer Vision, with research interests
 focused on self-supervised representation learning for image and video
 foundation models.
-
-**Research keywords**
-*Computer Vision, Self-Supervised Learning, Manifold Geometry*
